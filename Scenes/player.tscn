@@ -109,3 +109,4 @@ autoplay = &"idle"
 
 [connection signal="area_entered" from="DialogueSensor" to="." method="_on_dialogue_sensor_area_entered"]
 [connection signal="area_exited" from="DialogueSensor" to="." method="_on_dialogue_sensor_area_exited"]
+[connection signal="timeout" from="DialogueCooldownTimer" to="." method="_on_dialogue_cooldown_timer_timeout"]

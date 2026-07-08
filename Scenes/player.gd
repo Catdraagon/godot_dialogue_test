@@ -59,16 +59,6 @@ func _on_dialogue_sensor_area_entered(area: Area2D) -> void:
 		dialogue_availible = true
 		npc_name = area.name
 
-func _on_timer_timeout() -> void:
-	Globals.timer_active = false
-	$DialogueCooldownTimer.stop()
-	$DialogueSensor.monitoring = true
-	print("timer over")
-	if npc_in_range:
-		print("Dialogue availible")
-		dialogue_availible = true
-
-
 func _on_dialogue_sensor_area_exited(area: Area2D) -> void:
 	print("area exited")
 	if area.is_in_group("NPC"):
@@ -77,3 +67,13 @@ func _on_dialogue_sensor_area_exited(area: Area2D) -> void:
 		dialogue_availible = false
 		print("Dialogue not availible")
 		npc_name = ""
+
+
+func _on_dialogue_cooldown_timer_timeout() -> void:
+	print("timer stopped")
+	Globals.timer_active = false
+	$DialogueSensor.monitoring = true
+	print("timer over")
+	if npc_in_range:
+		print("Dialogue availible")
+		dialogue_availible = true
