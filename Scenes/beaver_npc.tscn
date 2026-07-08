@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bqn7c35otvg7c"]
+
+[ext_resource type="Script" uid="uid://7msradhrxkb0" path="res://Scenes/beaver_npc.gd" id="1_b7bog"]
+[ext_resource type="Texture2D" uid="uid://yi6yydq0w2g3" path="res://Art/BEAVER.png" id="1_li0mh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_li0mh"]
+radius = 180.025
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hy3eo"]
+size = Vector2(99, 53)
+
+[node name="BeaverNPC" type="Area2D" unique_id=54324534]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_b7bog")
+
+[node name="Beaver" type="Sprite2D" parent="." unique_id=984915052]
+texture = ExtResource("1_li0mh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=251057049]
+shape = SubResource("CircleShape2D_li0mh")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1355588270]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1739137613]
+position = Vector2(-30.5, 26.5)
+shape = SubResource("RectangleShape2D_hy3eo")

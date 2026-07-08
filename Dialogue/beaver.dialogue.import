@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://wpb3m4sjpuxg"
+path="res://.godot/imported/beaver.dialogue-4c4fad5be84eeefaf4ac8c8d04b56e7e.tres"
+
+[deps]
+
+source_file="res://Dialogue/beaver.dialogue"
+dest_files=["res://.godot/imported/beaver.dialogue-4c4fad5be84eeefaf4ac8c8d04b56e7e.tres"]
+
+[params]
+
+defaults=true

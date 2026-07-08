@@ -1,0 +1,12 @@
+~ start
+set Globals.dialogue_active = true
+[color=green]Green[/color] Beaver Boy: [color=green]green[/color]
+- green
+	[color=green]Green[/color] Beaver Boy: [color=green]GREEN INDEED, MY BROTHER FROM ANOTHER MOTHER[/color]
+	set Globals.player_tint = Color(0.00, 0.82, 0.00, 1.00)
+- whatever
+	[color=green]Green[/color] Beaver Boy: wa[color=green]green[/color]ver
+[color=green]Green[/color] Beaver Boy: [color=green]green[color=green]
+set Globals.dialogue_active = false
+set Globals.timer_active = true
+=> END

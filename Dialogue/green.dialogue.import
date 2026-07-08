@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cgylat0tf5n0x"
+path="res://.godot/imported/green.dialogue-8cef2d516fb82ecdf4bac4bdf9a322cf.tres"
+
+[deps]
+
+source_file="res://Dialogue/green.dialogue"
+dest_files=["res://.godot/imported/green.dialogue-8cef2d516fb82ecdf4bac4bdf9a322cf.tres"]
+
+[params]
+
+defaults=true

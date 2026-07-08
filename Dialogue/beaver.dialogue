@@ -1,0 +1,20 @@
+~ start
+set Globals.dialogue_active = true
+Beaver: [wave amp=80.0 freq=15.0](beaver sound)[/wave]
+- (beaver sound)
+	Beaver: [wave amp=160.0 freq=30.0](BEAVER SOUND)[/wave]
+	- (BEAVER SOUND)
+		Beaver: [wave amp=320.0 freq=60.0](BEAVER SOUND)[/wave]
+		- (BEAVER SOUND)
+			Beaver: [wave amp=640.0 freq=120.0]AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA[/wave]
+- what??????
+	Beaver: hi
+	Beaver: i am [color=green][wave]NUNYA[/wave][/color]
+	Beaver: [speed=2][color=red]NUNYA BUSINESS[/color][speed=0.5][wave amp=32.0 freq=10.0] HA [wait=0.5]HA [wait=0.5]HA [wait=0.5]HA [wait=0.5]HA [wait=0.5]HA [wait=0.5]HA [wait=0.5][/wave]
+- baby shark too too too too too, baby shark too too too too too, baby shark
+	Beaver: [wave]I LOVE THAT SONG[/wave]
+	Beaver: however
+Beaver: go away[wait=1][wave] NOW[/wave]
+set Globals.dialogue_active = false
+set Globals.timer_active = true
+=> END

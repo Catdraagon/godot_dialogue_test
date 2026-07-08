@@ -1,0 +1,7 @@
+~ start
+set Globals.dialogue_active = true
+Beaver: [[Hi|Howdy doo|Howdy|Hello|Salutations!]]
+Beaver: [[I'm just watching the sunset.|Do you like PUMPKINS???|I am a teapot!|Beaver.|Rainbow?|Sometimes in life we have to make the hard choices and take the good with the bad. Don't choose all good because it'll come back and bite you later -  the world needs balance. Also, yoyo.|What if the real beaver is the friends we made along the way?|Hoi! I'm Tebbie!|I really like KAJONKIEPIES. This morning I ate one with old tires and purple.]]
+set Globals.dialogue_active = false
+set Globals.timer_active = true
+=> END

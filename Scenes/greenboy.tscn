@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bi60j7nahik34"]
+
+[ext_resource type="Texture2D" uid="uid://bcswy3or4n1c4" path="res://Art/BEAVER_THAT_IS_VERY_EXCITED.png" id="1_d3guc"]
+[ext_resource type="Script" uid="uid://ddpf8jwxrddg4" path="res://Scenes/greenboy.gd" id="1_xygvh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d3guc"]
+radius = 239.00836
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nang1"]
+size = Vector2(119, 89)
+
+[node name="GreenNPC" type="Area2D" unique_id=2069364907]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_xygvh")
+
+[node name="BeaverThatIsVeryExcited" type="Sprite2D" parent="." unique_id=1605067298]
+modulate = Color(0, 0.8235294, 0, 1)
+scale = Vector2(1, 1.395313)
+texture = ExtResource("1_d3guc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1740517707]
+position = Vector2(-27, 1)
+shape = SubResource("CircleShape2D_d3guc")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=970050543]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1911886849]
+position = Vector2(-29.5, 53.5)
+shape = SubResource("RectangleShape2D_nang1")
