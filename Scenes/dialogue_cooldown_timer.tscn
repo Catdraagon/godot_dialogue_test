@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://0tc3fa6juk3"]
 
-[ext_resource type="Script" uid="uid://f0hqmchxs0da" path="res://dialogue_cooldown_timer.gd" id="1_8ptmo"]
+[ext_resource type="Script" uid="uid://f0hqmchxs0da" path="res://Scenes/dialogue_cooldown_timer.gd" id="1_8ptmo"]
 
 [node name="DialogueCooldownTimer" type="Timer" unique_id=2114733619]
-wait_time = 0.5
+wait_time = 0.2
 one_shot = true
 script = ExtResource("1_8ptmo")

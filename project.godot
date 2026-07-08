@@ -19,6 +19,8 @@ config/icon="res://Art/icon.svg"
 
 DialogueManager="*uid://c3rodes2l3gxb"
 Globals="*uid://7l2oooxjsvax"
+GameState="*uid://cclqxqjed335l"
+GlobalFunctions="*uid://bbibx00wewc5s"
 
 [dialogue_manager]
 

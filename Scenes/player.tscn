@@ -5,7 +5,7 @@
 [ext_resource type="Resource" uid="uid://cgylat0tf5n0x" path="res://Dialogue/green.dialogue" id="3_vgqql"]
 [ext_resource type="Resource" uid="uid://c8vw4jevs61a6" path="res://Dialogue/default.dialogue" id="4_fkybt"]
 [ext_resource type="Texture2D" uid="uid://6727dpss4mjs" path="res://Art/pixilart-sprite (3).png" id="6_3smsa"]
-[ext_resource type="PackedScene" uid="uid://0tc3fa6juk3" path="res://dialogue_cooldown_timer.tscn" id="6_x3wgy"]
+[ext_resource type="PackedScene" uid="uid://0tc3fa6juk3" path="res://Scenes/dialogue_cooldown_timer.tscn" id="6_x3wgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4flbx"]
 size = Vector2(89, 60)
