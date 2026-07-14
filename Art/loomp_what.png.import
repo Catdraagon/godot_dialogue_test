@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bphfhxw68rbmo"
-path="res://.godot/imported/normal_beaver_talk.png-cb7c0080c56cf5781b7e2884143923df.ctex"
+uid="uid://efaoontn8spy"
+path="res://.godot/imported/loomp_what.png-88b4784b13150d32a64b4e0beaeece10.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/normal_beaver_talk.png"
-dest_files=["res://.godot/imported/normal_beaver_talk.png-cb7c0080c56cf5781b7e2884143923df.ctex"]
+source_file="res://Art/loomp_what.png"
+dest_files=["res://.godot/imported/loomp_what.png-88b4784b13150d32a64b4e0beaeece10.ctex"]
 
 [params]
 

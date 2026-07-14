@@ -6,6 +6,8 @@ extends CharacterBody2D
 @export var beaver : Resource
 @export var green_beaver : Resource
 @export var default_dialogue : Resource
+@export var king_dialogue : Resource
+@export var chonk_dialogue : Resource
 
 var dialogue_availible : bool = false
 
@@ -31,6 +33,10 @@ func _physics_process(delta: float) -> void:
 			dialogue_resource = beaver
 		elif npc_name == "GreenNPC":
 			dialogue_resource = green_beaver
+		elif npc_name == "BeaverKingNPC":
+			dialogue_resource = king_dialogue
+		elif npc_name == "ChonkyBeaver":
+			dialogue_resource = chonk_dialogue
 		else:
 			dialogue_resource = default_dialogue
 			

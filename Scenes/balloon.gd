@@ -23,6 +23,8 @@ extends CanvasLayer
 ## A sound player for voice lines (if they exist).
 @onready var audio_stream_player: AudioStreamPlayer = %AudioStreamPlayer
 
+@onready var portrait = %Portrait
+
 ## Temporary game states
 var temporary_game_states: Array = []
 
@@ -134,6 +136,12 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
+	
+	var portrait_path : String = "res://Art/%s.png" % dialogue_line.character
+	if ResourceLoader.exists(portrait_path):
+		portrait.texture = load(portrait_path)
+	else:
+		portrait.texture = null
 
 	dialogue_label.hide()
 	dialogue_label.dialogue_line = dialogue_line
@@ -225,3 +233,14 @@ func show_example_dialogue_balloon(resource: DialogueResource, title: String = "
 	dialogue_resource = resource 
 	
 	return balloon
+
+
+func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
+	if !letter == " ":
+		var sound_path : String = "res://TalkSounds/%s.mp3" % dialogue_line.character
+		if ResourceLoader.exists(sound_path):
+			%AudioStreamPlayer.stream = load(sound_path)
+			%AudioStreamPlayer.pitch_scale = randf_range(0.9, 1.1)
+			%AudioStreamPlayer.play()
+		else:
+			pass

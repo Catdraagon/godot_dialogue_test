@@ -1,0 +1,14 @@
+~ start
+set Globals.dialogue_active = true
+set GlobalFunctions.chonk_animation = "Idle"
+Chonk: ME CHONK
+- I am a chonk too
+- Ha ha ur fat
+- GO ON A DIET
+- Can I pet you?
+- Something
+Chonk: ME CHONK
+set GlobalFunctions.chonk_animation = ""
+set Globals.dialogue_active = false
+set Globals.timer_active = true
+=> END

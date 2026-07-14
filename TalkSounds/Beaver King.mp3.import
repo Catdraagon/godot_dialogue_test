@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cskjxpvlece86"
+path="res://.godot/imported/Beaver King.mp3-06ef786a30da19e7e0aa3fabbffb9871.mp3str"
+
+[deps]
+
+source_file="res://TalkSounds/Beaver King.mp3"
+dest_files=["res://.godot/imported/Beaver King.mp3-06ef786a30da19e7e0aa3fabbffb9871.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

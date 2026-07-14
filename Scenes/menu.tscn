@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://bjx5qmrkgjhfn"]
+
+[ext_resource type="FontFile" uid="uid://caodh858tmnhi" path="res://Art/JetBrainsMono-SemiBold.ttf" id="1_1rerr"]
+[ext_resource type="Script" uid="uid://mxwg6bowgmuu" path="res://Scenes/menu.gd" id="1_xhh6f"]
+[ext_resource type="Texture2D" uid="uid://dhyy34ehqd1mn" path="res://Art/logo.png" id="2_158mb"]
+[ext_resource type="Texture2D" uid="uid://dq88dbje7k8sf" path="res://Art/piro4d-texture-1516370.jpg" id="2_wwsa2"]
+[ext_resource type="PackedScene" uid="uid://ct3lnx43fhi0f" path="res://Scenes/ambient_particles.tscn" id="3_cayip"]
+[ext_resource type="AudioStream" uid="uid://cl2ijnuu1bclu" path="res://TalkSounds/Menu Theme.mp3" id="6_jsrd8"]
+[ext_resource type="AudioStream" uid="uid://bnp8lk57np0s2" path="res://TalkSounds/river.mp3" id="7_6swd7"]
+[ext_resource type="AudioStream" uid="uid://ckde7uvrye0sg" path="res://TalkSounds/Birdsong.mp3" id="7_q3rjx"]
+[ext_resource type="AudioStream" uid="uid://nc3oeloyml6q" path="res://TalkSounds/Beaver.mp3" id="7_wbdvm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u4yt8"]
+bg_color = Color(0.6462661, 0.47236985, 0.38836053, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.29302067, 0.16105193, 0.04708662, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+shadow_size = 13
+shadow_offset = Vector2(5, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1rerr"]
+bg_color = Color(0.29302067, 0.16105193, 0.04708662, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="Animation" id="Animation_7qvly"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6swd7"]
+resource_name = "fade_in"
+length = 1.5666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7qvly"]
+_data = {
+&"RESET": SubResource("Animation_7qvly"),
+&"fade_in": SubResource("Animation_6swd7")
+}
+
+[node name="Menu" type="Control" unique_id=2028243632]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_xhh6f")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=366677741]
+layer = -1
+follow_viewport_enabled = true
+
+[node name="Piro4dTexture1516370" type="Sprite2D" parent="CanvasLayer" unique_id=1966001665]
+position = Vector2(1153, 647)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_wwsa2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=61857640]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -56.5
+offset_right = 75.0
+offset_bottom = 56.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1148037591]
+layout_mode = 2
+
+[node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=552807555]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_1rerr")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_u4yt8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rerr")
+text = "Play"
+
+[node name="HowToPlay" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1867748516]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_1rerr")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_u4yt8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rerr")
+text = "Controls"
+
+[node name="ControlLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1587015452]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1rerr")
+theme_override_font_sizes/font_size = 18
+text = "Arrow keys to move, Z to interact
+Escape to quit game"
+horizontal_alignment = 1
+
+[node name="Exit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=439027556]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_1rerr")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_u4yt8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1rerr")
+text = "Exit
+"
+
+[node name="Logo" type="Sprite2D" parent="MarginContainer/VBoxContainer" unique_id=293456192]
+position = Vector2(150, -140)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_158mb")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=2038349532]
+follow_viewport_enabled = true
+
+[node name="AmbientParticles2" parent="CanvasLayer2" unique_id=502227551 instance=ExtResource("3_cayip")]
+position = Vector2(900, 400)
+amount = 300
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=476644410]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="MarginContainer2" unique_id=905253151]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_1rerr")
+theme_override_font_sizes/font_size = 24
+text = "A game by Insomniac Pelican     "
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=977248860]
+stream = ExtResource("6_jsrd8")
+autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1931327614]
+stream = ExtResource("7_6swd7")
+volume_db = -7.5
+autoplay = true
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=806873382]
+stream = ExtResource("7_q3rjx")
+volume_db = 10.0
+autoplay = true
+
+[node name="ButtonSound" type="AudioStreamPlayer" parent="." unique_id=2001699297]
+unique_name_in_owner = true
+stream = ExtResource("7_wbdvm")
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=1341762228]
+follow_viewport_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer3" unique_id=1167087223]
+modulate = Color(1, 1, 1, 0)
+offset_right = 2252.0
+offset_bottom = 1327.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer3/ColorRect" unique_id=1273281909]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_7qvly")
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HowToPlay" to="." method="_on_how_to_play_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Exit" to="." method="_on_exit_pressed"]

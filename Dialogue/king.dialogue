@@ -1,0 +1,24 @@
+~ start
+set Globals.dialogue_active = true
+Beaver King: Halt, peasant! Bow before...
+Beaver King: HIS MAJESTY THE BEAVER KING!!!!!!
+- Bow
+	Beaver King: Yes! You acknowledge my royal status!
+	Beaver King: Indeed I am above all others!
+	- What if I'm taller than you
+		Beaver King: I hadn't thinked of that.
+	- Yep
+		Beaver King: Yes indeed.
+- Ignore him
+	Beaver King: ACKNOWLDGE MY PRESENCE, IDIOT.
+	- Pet him
+		Beaver King: MY FLUFFINESS IS IRRESISTIBLE!!!!!!!!
+	- There is only one idiot in this room
+		Beaver King: yes. i agree.
+		Beaver King: WAIT ARE YOU CALLING ME AN IDIOT-
+- Blow a raspberry at him
+	Beaver King: That sound reminds me of the glorious trumpets that announce my presence!
+	Beaver King: Truly you are a talented trumpet.
+set Globals.dialogue_active = false
+set Globals.timer_active = true
+=> END

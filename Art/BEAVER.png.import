@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yi6yydq0w2g3"
-path="res://.godot/imported/BEAVER.png-8f7d8167ddf65ac1d991732ed2ead56b.ctex"
+uid="uid://ewbtkvsoojvm"
+path="res://.godot/imported/Beaver.png-ee1e6639206f7b6c56c64ebdee80ac90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/BEAVER.png"
-dest_files=["res://.godot/imported/BEAVER.png-8f7d8167ddf65ac1d991732ed2ead56b.ctex"]
+source_file="res://Art/Beaver.png"
+dest_files=["res://.godot/imported/Beaver.png-ee1e6639206f7b6c56c64ebdee80ac90.ctex"]
 
 [params]
 

@@ -4,7 +4,10 @@
 [ext_resource type="Resource" uid="uid://wpb3m4sjpuxg" path="res://Dialogue/beaver.dialogue" id="2_6t5aa"]
 [ext_resource type="Resource" uid="uid://cgylat0tf5n0x" path="res://Dialogue/green.dialogue" id="3_vgqql"]
 [ext_resource type="Resource" uid="uid://c8vw4jevs61a6" path="res://Dialogue/default.dialogue" id="4_fkybt"]
+[ext_resource type="PackedScene" uid="uid://kw23a5okqopf" path="res://Scenes/shadow.tscn" id="5_3smsa"]
+[ext_resource type="Resource" uid="uid://cd06dylltx1sr" path="res://Dialogue/king.dialogue" id="5_8erm5"]
 [ext_resource type="Texture2D" uid="uid://6727dpss4mjs" path="res://Art/pixilart-sprite (3).png" id="6_3smsa"]
+[ext_resource type="Resource" uid="uid://dimow0lxlaxse" path="res://Dialogue/chonk.dialogue" id="6_f1ek2"]
 [ext_resource type="PackedScene" uid="uid://0tc3fa6juk3" path="res://Scenes/dialogue_cooldown_timer.tscn" id="6_x3wgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4flbx"]
@@ -73,6 +76,11 @@ script = ExtResource("1_onrkg")
 beaver = ExtResource("2_6t5aa")
 green_beaver = ExtResource("3_vgqql")
 default_dialogue = ExtResource("4_fkybt")
+king_dialogue = ExtResource("5_8erm5")
+chonk_dialogue = ExtResource("6_f1ek2")
+
+[node name="Shadow" parent="." unique_id=1572838659 instance=ExtResource("5_3smsa")]
+position = Vector2(0.605, 56.53)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=875257012]
 position = Vector2(-0.5, 17)
@@ -86,6 +94,7 @@ collision_mask = 2
 shape = SubResource("CircleShape2D_cvnsp")
 
 [node name="DebugText" type="Label" parent="." unique_id=2057702348]
+visible = false
 offset_left = -209.0
 offset_top = -219.0
 offset_right = -24.0

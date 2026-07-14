@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c5mu2tstakueh"]
+
+[ext_resource type="PackedScene" uid="uid://kw23a5okqopf" path="res://Scenes/shadow.tscn" id="1_s5ffu"]
+[ext_resource type="Texture2D" uid="uid://cafx2v71do3re" path="res://Art/reeds.png" id="2_gao57"]
+
+[node name="Reeds" type="Node2D" unique_id=1853042849]
+position = Vector2(-1, -5)
+scale = Vector2(10, 10)
+
+[node name="Shadow" parent="." unique_id=1572838659 instance=ExtResource("1_s5ffu")]
+position = Vector2(0, 2.6)
+scale = Vector2(0.22285575, 0.12929687)
+
+[node name="Reeds" type="Sprite2D" parent="." unique_id=1286698000]
+position = Vector2(-1.4000012, -10.699993)
+texture = ExtResource("2_gao57")

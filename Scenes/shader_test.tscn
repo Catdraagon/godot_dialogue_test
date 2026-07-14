@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c58lvthhn7m74"]
+
+[ext_resource type="Texture2D" uid="uid://yi6yydq0w2g3" path="res://Art/BEAVER_sprite.png" id="1_56mpk"]
+[ext_resource type="Shader" uid="uid://dvmr4ljelfmej" path="res://Scenes/world_shader.gdshader" id="1_wso2r"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w2ob4"]
+shader = ExtResource("1_wso2r")
+shader_parameter/distorted_value = 0.0
+shader_parameter/brightness_value = 1.1790000560025
+
+[node name="ShaderTest" type="Node2D" unique_id=1957293336]
+
+[node name="BeaverSprite" type="Sprite2D" parent="." unique_id=391086444]
+material = SubResource("ShaderMaterial_w2ob4")
+position = Vector2(180, 60)
+texture = ExtResource("1_56mpk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1673386342]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.58431375, 0.28235295, 0.003921569, 1)

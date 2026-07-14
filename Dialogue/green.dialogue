@@ -1,25 +1,27 @@
 ~ start
 if GameState.player_is_green == false
 	set Globals.dialogue_active = true
-	[color=green]Green[/color] Beaver Boy: [color=green]green[/color]
+	Green Beaver Boy: [color=green]green[/color]
 	- green
-		[color=green]Green[/color] Beaver Boy: [color=green]GREEN INDEED, MY BROTHER FROM ANOTHER MOTHER[/color]
+		Green Beaver Boy: [color=green]GREEN INDEED, MY BROTHER FROM ANOTHER MOTHER[/color]
 		set Globals.player_tint = Color(0.00, 0.82, 0.00, 1.00)
 		set GameState.player_is_green = true
 	- whatever
-		[color=green]Green[/color] Beaver Boy: wa[color=green]green[/color]ver
-	[color=green]Green[/color] Beaver Boy: [color=green]green[color=green]
+		Green Beaver Boy: wa[color=green]green[/color]ver
+	Green Beaver Boy: [color=green]green[color=green]
 	set Globals.dialogue_active = false
 	set Globals.timer_active = true
 else
 	set Globals.dialogue_active = true
-	[color=green]Green[/color] Beaver Boy: [color=green]GREEN! :)[/color]
+	Green Beaver Boy: [color=green]GREEN! :)[/color]
 	- I agreen!
-		[color=green]Green[/color] Beaver Boy: [color=green]GREN[/color]
+		Green Beaver Boy: [color=green]GREN[/color]
 	- No.
 		set GlobalFunctions.greenboy_animation = "freak out"
-		[color=green]Green[/color] Beaver Boy: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+		Green Beaver Boy: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 		set GlobalFunctions.greenboy_animation = ""
+		set Globals.player_tint = Color(1, 1, 1, 1)
+		set GameState.player_is_green = false
 	set Globals.dialogue_active = false
 	set Globals.timer_active = true
 => END

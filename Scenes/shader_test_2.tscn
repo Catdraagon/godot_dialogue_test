@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://xbtqkrocgk70"]
+
+[ext_resource type="Shader" uid="uid://cq0soamct8nkt" path="res://Scenes/shader_test_2.gdshader" id="1_7ktwr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7ktwr"]
+shader = ExtResource("1_7ktwr")
+shader_parameter/progress = 0.5
+shader_parameter/freq = 2.5
+shader_parameter/amp = 0.1
+shader_parameter/speed = 2.0
+shader_parameter/backgroundColor = Color(1, 1, 1, 0)
+shader_parameter/waveColor = Color(1, 0, 0, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_366aa"]
+shader = ExtResource("1_7ktwr")
+shader_parameter/progress = 0.5
+shader_parameter/freq = 2.5
+shader_parameter/amp = 1.0
+shader_parameter/speed = 2.0
+shader_parameter/backgroundColor = Color(0, 0, 0, 1)
+shader_parameter/waveColor = Color(1, 1, 1, 1)
+
+[node name="ShaderTest2" type="Node2D" unique_id=189742067]
+
+[node name="water" type="ColorRect" parent="." unique_id=1021809996]
+material = SubResource("ShaderMaterial_7ktwr")
+offset_right = 272.0
+offset_bottom = 96.0
+color = Color(0.026370935, 0.53327125, 0.7453704, 1)
+
+[node name="test" type="ColorRect" parent="." unique_id=538239562]
+material = SubResource("ShaderMaterial_366aa")
+offset_left = -154.0
+offset_top = -18.0
+offset_right = -114.0
+offset_bottom = 22.0
+color = Color(0.8159317, 0, 0.3810158, 1)

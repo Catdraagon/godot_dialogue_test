@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dimow0lxlaxse"
+path="res://.godot/imported/chonk.dialogue-0a553bf631f92f9797f8e06c8ab16332.tres"
+
+[deps]
+
+source_file="res://Dialogue/chonk.dialogue"
+dest_files=["res://.godot/imported/chonk.dialogue-0a553bf631f92f9797f8e06c8ab16332.tres"]
+
+[params]
+
+defaults=true

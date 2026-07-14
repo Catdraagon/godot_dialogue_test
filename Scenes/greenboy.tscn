@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bcswy3or4n1c4" path="res://Art/BEAVER_THAT_IS_VERY_EXCITED.png" id="1_d3guc"]
 [ext_resource type="Script" uid="uid://ddpf8jwxrddg4" path="res://Scenes/greenboy.gd" id="1_xygvh"]
+[ext_resource type="PackedScene" uid="uid://kw23a5okqopf" path="res://Scenes/shadow.tscn" id="2_7uc22"]
 
 [sub_resource type="Animation" id="Animation_7uc22"]
 length = 0.001
@@ -50,6 +51,10 @@ size = Vector2(119, 89)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_xygvh")
+
+[node name="Shadow" parent="." unique_id=1572838659 instance=ExtResource("2_7uc22")]
+position = Vector2(-29.000004, 124)
+scale = Vector2(4.923077, 1.4062499)
 
 [node name="BeaverThatIsVeryExcited" type="Sprite2D" parent="." unique_id=1605067298]
 modulate = Color(0, 0.8235294, 0, 1)

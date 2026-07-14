@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbkquxiqtqakf"
-path="res://.godot/imported/greenboy_talk.png-3bc3ce0c53e275ae507937a6448b9206.ctex"
+uid="uid://cl2pqfsxd0s4w"
+path="res://.godot/imported/grass_tileset.png-214955eaa386dbaaf24d88814abedfef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/greenboy_talk.png"
-dest_files=["res://.godot/imported/greenboy_talk.png-3bc3ce0c53e275ae507937a6448b9206.ctex"]
+source_file="res://Art/grass_tileset.png"
+dest_files=["res://.godot/imported/grass_tileset.png-214955eaa386dbaaf24d88814abedfef.ctex"]
 
 [params]
 

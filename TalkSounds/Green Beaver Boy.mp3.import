@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bmx11dy6i7syv"
+path="res://.godot/imported/Green Beaver Boy.mp3-c0a2430da15cbd5d185758031e24e64b.mp3str"
+
+[deps]
+
+source_file="res://TalkSounds/Green Beaver Boy.mp3"
+dest_files=["res://.godot/imported/Green Beaver Boy.mp3-c0a2430da15cbd5d185758031e24e64b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
